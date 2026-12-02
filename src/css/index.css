@@ -506,3 +506,27 @@ body {
   grid-column: 1/2;
   grid-row: 2/4;
 }
+
+.footer {
+  margin-top: 2.5rem;
+  background-image: url("../img/footer_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.footer__content {
+  display: flex;
+  justify-content: end;
+  flex-direction: column;
+  min-height: 25rem;
+  padding-bottom: 4rem;
+  color: #fff;
+}
+.footer__copy {
+  margin: 0;
+  padding: 1rem;
+  background-color: #343a40;
+  color: #fff;
+  font-size: 1.3rem;
+  text-align: center;
+}
