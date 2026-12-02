@@ -93,3 +93,25 @@
 	}
   }
 }
+.about {
+  background-color: vars.$main-color;
+  .about__container {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: 1fr 30rem;
+	background-image: url("../img/nosotros.jpg");
+	background-position: bottom center;
+	background-repeat: no-repeat;
+  }
+  &__content {
+	background-color: vars.$main-color;
+	padding: 1rem 2rem;
+  }
+  &__title {
+	font-size: vars.$main-title-size;
+	font-weight: 900;
+  }
+  &__text {
+	line-height: 2;
+  }
+}
