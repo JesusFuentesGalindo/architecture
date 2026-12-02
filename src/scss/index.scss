@@ -115,3 +115,51 @@
 	line-height: 2;
   }
 }
+.models {
+  background-color: vars.$main-color;
+  font-family: vars.$main-font;
+  &__title {
+	margin-bottom: 2rem;
+	font-size: vars.$main-title-size;
+	font-weight: 900;
+  }
+  &__container {
+	.model {
+	  display: grid;
+	  grid-template-columns: minmax(0, 1fr);
+	  grid-template-rows: repeat(2, 1fr);
+	  background-repeat: no-repeat;
+	  background-position: bottom center;
+	  &__title {
+		margin: 1.5rem 0;
+		font-size: 3rem;
+		font-weight: 900;
+	  }
+	  &__description {
+		line-height: 2;
+	  }
+	  &__link {
+		display: inline-block;
+		margin-top: .5rem;
+		padding: .3rem 1rem;
+		border: 1px solid vars.$secondary-color;
+		color: vars.$accent-color;
+		text-decoration: none;
+	  }
+	  &__content {
+		grid-row: 1 / 2;
+		padding: 3rem;
+		background-color: vars.$main-color;
+	  }
+	}
+	.model:first-child {
+	  background-image: url("../img/modelo_basico.jpg");
+	}
+	.model:nth-child(2) {
+	  background-image: url("../img/modelo_premier.jpg");
+	}
+	.model:last-child {
+	  background-image: url("../img/modelo_elite.jpg");
+	}
+  }
+}

@@ -432,3 +432,50 @@ body {
 .about__text {
   line-height: 2;
 }
+
+.models {
+  background-color: #fff;
+  font-family: "Raleway", sans-serif;
+}
+.models__title {
+  margin-bottom: 2rem;
+  font-size: 3.5rem;
+  font-weight: 900;
+}
+.models__container .model {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+}
+.models__container .model__title {
+  margin: 1.5rem 0;
+  font-size: 3rem;
+  font-weight: 900;
+}
+.models__container .model__description {
+  line-height: 2;
+}
+.models__container .model__link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.3rem 1rem;
+  border: 1px solid #000;
+  color: #343a40;
+  text-decoration: none;
+}
+.models__container .model__content {
+  grid-row: 1/2;
+  padding: 3rem;
+  background-color: #fff;
+}
+.models__container .model:first-child {
+  background-image: url("../img/modelo_basico.jpg");
+}
+.models__container .model:nth-child(2) {
+  background-image: url("../img/modelo_premier.jpg");
+}
+.models__container .model:last-child {
+  background-image: url("../img/modelo_elite.jpg");
+}
